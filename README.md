@@ -1,88 +1,115 @@
 # 札幌・小樽旅行 しおり
 
-🚗 基本移動: レンタカー
+🚗 交通手段： 基本レンタカー
 
 ---
 
-## Day 1 - 札幌着
+## Day 1 (8/12) ー 札幌着
 
-- **14:30** ✈️ 新千歳空港 到着
-- **17:00** 🏨 ホテル：チェックイン - すすきの
-- **18:00** 🍖 夕食：ジンギスカン - [しろくま 本店](https://nisso.gr.jp/shirokuma/) ([Map](https://maps.app.goo.gl/bDaAGc8A9hRDBefL8))
-- **21:00** 🌃 観光： [JRタワー展望室](https://www.jr-tower.com/t38) ([Map](https://maps.app.goo.gl/4JwqCPja4KKGpg7dA))
-- **22:00** 🏨 ホテル：帰宅 - すすきの
+### 北海道 到着（新千歳空港）
 
----
+### 昼（14:30 ～）ー すすきのへドライブ
 
-## Day 2 - 札幌観光
+- **14:30** ✈️ 空港着 → 手続き → レンタカーを借りる
+- **15:00** 🚗 ドライブスタート ★ どこか寄り道する？
+  - 札幌までまっすぐ → エスコンフィールド とか 寄り道 ([ルートMap](https://maps.app.goo.gl/3KTAbRJcFZPXDPEy6))
+  - ゆっくり自然を満喫 → 支笏湖沿いをゆったりドライブ ([ルートMap](https://maps.app.goo.gl/sFjLFCSJEUEhxJx87))
+- **17:00** 🏨 **ホテル** チェックイン
+  - 春山 : ランプライトブックスホテル札幌 ([Map](https://maps.app.goo.gl/Kze1dhYakHFByiK79))
+  - 新藤・荒川 : ホテルリブマックス札幌すすきの ([Map](https://maps.app.goo.gl/J9hJagEYZGy4AhZb9))
 
-- **09:00** 🚶 散策：[<u>★ 札幌市街 ★</u>](#札幌市街)
-- **11:30** 🦀 昼食：[二条市場(海鮮)](https://nijomarket.com/) ([Map](https://maps.app.goo.gl/yNndmPaZSoyd9Yyg7))
-- **13:00** 🐼 観光：[円山公園/動物園](https://www.city.sapporo.jp/zoo/) ([Map](https://maps.app.goo.gl/82S968WJtM9UHpCJ9))
-- **16:00** 🍫 観光：[白い恋人パーク](https://www.shiroikoibitopark.jp/) ([Map](https://maps.app.goo.gl/RQUmwhF3gYith2Po8))
-- **18:00** 🍛 夕食：スープカレー - [円山教授。本店](https://tabelog.com/hokkaido/A0101/A010105/1054392/) ([Map](https://maps.app.goo.gl/yP27rBjdFX2nmXp96))
-- **19:30** 🌃 散策：[<u>★ すすきの周辺 ★</u>](#すすきの周辺)
+### 夕食 ー ジンギスカン
+
+- **18:00** 🍖 **大黒屋 札幌1号店**
+[公式ページ](https://nisso.gr.jp/shirokuma/) ([Map](https://maps.app.goo.gl/y2rn4R2Czpe34epx7))
+
+### 夜 ー 札幌駅へ散歩
+
+- **20:00** 🌃 **JRタワー展望室** [公式ページ](https://www.jr-tower.com/t38) ([Map](https://maps.app.goo.gl/4JwqCPja4KKGpg7dA))
+- **21:00** 🏨 **ホテル** 戻る
+
+## Day 2 (8/13) ー 札幌観光
+
+### 朝 ー 札幌市街 散策
+
+- **09:00** 🚶 散策：<u>★ 札幌市街 ★</u>
+[（ルートMap）](https://maps.app.goo.gl/ahLSq8Wh24VeD8je7)
+### 昼食 ー ラーメン
+
+- **11:00** 🦀 **らー麺 えびそば 一幻** [公式ページ](https://www.ebisoba.com/ig2649/) ([Map](https://maps.app.goo.gl/eEnUJ9oKbtzCwhFo7))
+
+### 昼 ー 札幌郊外 観光
+
+- **13:00** 🐼 [円山公園/動物園](https://www.city.sapporo.jp/zoo/) ([Map](https://maps.app.goo.gl/82S968WJtM9UHpCJ9))
+- **16:00** 🍫 [白い恋人パーク](https://www.shiroikoibitopark.jp/) ([Map](https://maps.app.goo.gl/RQUmwhF3gYith2Po8))
+
+### 夕食 ー スープカレー
+
+- **17:00** **円山教授。本店**
+[公式ページ](https://nisso.gr.jp/shirokuma/) ([Map](https://maps.app.goo.gl/y2rn4R2Czpe34epx7))
+
+### 夜 ー すすきの市街 散策
+
+- **20:30** 🌃 散策：<u>★ すすきの周辺 ★</u>
 - **21:00** ♨️ 温泉：[すすきの天然温泉 湯香郷](https://www.toukakyo.jp/index.php) ([Map](https://maps.app.goo.gl/whN9qVU6r4LAfRev8))
 - **22:00** 🏨 ホテル：帰宅 - すすきの
 
----
+## Day 3 (8/14) ー 小樽観光
 
-## Day 3 - 小樽観光
+### 朝 ー 小樽へ
 
-- **08:00** 🚗 移動：小樽へ
-- **09:00** 🥖 軽食：かま栄直販店でパンロール
-- **11:00** ⛴️ 観光：観光船 - [あおばと:オタモイ海岸ルート](https://otaru-kankousen.jp/ships/)
-- **13:00** 🍗 昼食：[若鶏時代 なると](https://www.naruto-ya.com) ([Map](https://maps.app.goo.gl/5JnnnScne9HLuzk78))
-- **14:00** 🚶 散策：[<u>★ 小樽港 ★</u>](#小樽港)
-- **16:00** 🍰 軽食：チーズケーキ - [ルタオ本店](https://www.letao-brand.jp/shop/letao/) ([Map](https://maps.app.goo.gl/VfjSZCbkXHwasNZv5))
-- **17:00** 🎶 観光：[小樽オルゴール堂](https://www.otaru-orgel.co.jp) ([Map](https://maps.app.goo.gl/78MfpwejE4rvDc6R8))
+- **08:00** 🚗 ドライブスタート ([ルートMap](
+https://maps.app.goo.gl/Eg2E8YukuQPG2hc5A))
+- **09:30** 🚗 ホテル駐車場へ
+
+### 昼前 ー 観光船
+
+- **11:00** ⛴️ [あおばと：オタモイ海岸ルート](https://otaru-kankousen.jp/ships/)
+
+### 昼食 ー 洋食
+
+- **13:00** 🍗 小樽バイン [公式ページ](https://www.otarubine.chuo-bus.co.jp) ([Map](https://maps.app.goo.gl/pFhiuXRcueDzEhdPA))
+
+### 昼 ー 小樽 散策
+
+- **14:00** 🚶 散策：<u>★ 小樽港 ★</u> ([ルートMap](https://maps.app.goo.gl/NG4ZMPS5xSgTaQkw8))
+  - 🍰 軽食：チーズケーキ - [ルタオ本店](https://www.letao-brand.jp/shop/letao/) ([Map](https://maps.app.goo.gl/VfjSZCbkXHwasNZv5))
+  - 🎶 観光：[小樽オルゴール堂](https://www.otaru-orgel.co.jp) ([Map](https://maps.app.goo.gl/78MfpwejE4rvDc6R8))
+
+### 夕方 ー 天狗山 展望台
+
 - **18:00** 🌆 展望台：[天狗山(ロープウェイ)](https://tenguyama.ckk.chuo-bus.co.jp) ([Map](https://maps.app.goo.gl/Q16Ub9T156eqA2Hc6))
-- **19:30** 🍷 夕食：[小樽バイン](https://www.otarubine.chuo-bus.co.jp) [Map](https://maps.app.goo.gl/RrxpxqNvwR8W98YJ8)
-- **20:30** 🛍️ 観光：夜の小樽港 or イオン小樽(映画やショッピング)
-- **22:00** 🏨 ホテル：チェックイン - [グランドパーク小樽](https://www.parkhotelgroup.com/ja/grand-park-otaru) ([Map](https://maps.app.goo.gl/n5wPmLzwqsf6i4v1A))
 
----
+### 夜 ー ディナー & 散策
 
-## Day 4 - 小樽散策 → 帰り
+- **19:30** 🏨 ホテル：チェックイン - [グランドパーク小樽](https://www.parkhotelgroup.com/ja/grand-park-otaru) ([Map](https://maps.app.goo.gl/n5wPmLzwqsf6i4v1A))
+- **20:00** 🍷 BBQ - [小樽港マリーナ](https://kitashiribeshi-net.tourbooking-japan.com/A/ja-JP/product-detail/1704) ([Map](https://maps.app.goo.gl/zYbG6DeEST245eAG8))
+- **22:00** 🏨 ホテル：帰宅 - 小樽
 
-- **08:15** 🧳 ホテル：チェックアウト(荷物はホテルに預ける)
-- **08:30** 🍱 朝食：小樽三角市場
-- **09:20** 🚶 散策：旧手宮線跡地
-- **10:30** 🧳 ホテル：荷物ピックアップ
-- **11:00** 🍜 昼食：味噌ラーメン - [みかん](https://tabelog.com/hokkaido/A0106/A010601/1000904/) ([Map](https://maps.app.goo.gl/aoz8h6x4XBqZT3Vs9))
-- **13:00** 🚗 移動：小樽発(レンタカー)
-- **14:00** ☕ カフェ：[View Cafe Your Time](https://viewcafe.tumblr.com) ([Map](https://maps.app.goo.gl/LDNGijQpgXKfTTvv6))
+## Day 4 (8/15) ー 小樽散策 → 帰り
+
+### 朝 ー 小樽 散策
+
+- **08:30** 🍱 朝食：イオンで適当に
+- **09:30** 🧳 ホテル：チェックアウト
+- **09:20** 🚶 散策：旧手宮線跡地 散歩
+
+### 昼食 ー 海鮮
+
+- **11:00** 🍱 [聖徳太子](https://tabelog.com/hokkaido/A0106/A010601/1002437/) ([Map](https://maps.app.goo.gl/5FL8bjPw7ygTcV8B9))
+
+### 昼 ー 空港へドライブ
+- **12:00** 🚗 移動：小樽発(レンタカー)
+- **13:30** ☕ カフェ：[View Cafe Your Time](https://viewcafe.tumblr.com) ([Map](https://maps.app.goo.gl/LDNGijQpgXKfTTvv6))
 - **15:00** 🚗 移動：空港へ
+
+### 空港 出発準備
+
 - **16:10** 🚌 空港：レンタカー返却手続き＋ターミナルへシャトルバス
 - **16:40** 🎡 買い物：新千歳空港
 - **17:20** ✅ 空港：チェックイン → 🛂 保安検査 → 🚪搭乗口
-- **18:00** ✈️ 新千歳空港 出発
 
----
-
-## ★ 各地の名所 ★
-
-### 札幌市街
-
-- 六花亭 札幌本店
-- 札幌ステラプレイス
-- 赤れんが庁舎
-- 北3条広場
-
-### すすきの周辺
-
-- ココノすすきの
-- ノルベサ
-- 狸小路商店街
-- サッポロラーメン横丁
-- さっぽろテレビ塔
-
-### 小樽港
-
-- 北一硝子 三号館
-- 小樽芸術村
-- 祝津パノラマ展望台
-- メルヘン交差点
+### 北海道 出発 （新千歳空港）
 
 ---
 
