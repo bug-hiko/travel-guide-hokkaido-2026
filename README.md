@@ -10,7 +10,7 @@
 
 ### 昼：新千歳 --> すすきの
 
-- **14:30** ✈️ 空港着 → 荷物の受け取り → レンタカーを借りる
+- **14:30** ✈️ 空港着 → 📦 荷物の受け取り → 🚗 レンタカーを借りる
 - **15:00** 🚗 ドライブ：すすきのへ
   - 札幌までまっすぐ → エスコンフィールド とか 寄り道 <[ルートMap](https://maps.app.goo.gl/3KTAbRJcFZPXDPEy6)>
   - ゆっくり自然を満喫 → 支笏湖沿いをゆったりドライブ <[ルートMap](https://maps.app.goo.gl/sFjLFCSJEUEhxJx87)>
@@ -34,6 +34,11 @@
 
 - **09:00** 🚶 散歩：札幌市街
 <[参考ルートMap](https://maps.app.goo.gl/ahLSq8Wh24VeD8je7)>
+  - [さっぽろテレビ塔](https://www.tv-tower.co.jp/)
+  - 札幌市時計台
+  - 製菓メーカー：[六花亭](https://www.rokkatei.co.jp)
+
+
 ### 昼食：ラーメン
 
 - **11:00** 🍜 [らー麺 えびそば 一幻](https://www.ebisoba.com/ig2649/) ([Map](https://maps.app.goo.gl/eEnUJ9oKbtzCwhFo7))
@@ -85,7 +90,7 @@ https://maps.app.goo.gl/Eg2E8YukuQPG2hc5A)>
 
 ### 夜：ディナー
 - **19:30** 🏨 ホテル：チェックイン - [グランドパーク小樽](https://www.parkhotelgroup.com/ja/grand-park-otaru) ([Map](https://maps.app.goo.gl/n5wPmLzwqsf6i4v1A))
-- **20:00** 🍷 BBQ - [小樽港マリーナ](https://kitashiribeshi-net.tourbooking-japan.com/A/ja-JP/product-detail/1704) ([Map](https://maps.app.goo.gl/zYbG6DeEST245eAG8))
+- **20:00** 🍷 BBQ：[小樽港マリーナ](https://kitashiribeshi-net.tourbooking-japan.com/A/ja-JP/product-detail/1704) ([Map](https://maps.app.goo.gl/zYbG6DeEST245eAG8))
 - **22:00** 🏨 ホテル：帰宅 - 小樽
 
 ## Day 4 (8/15) ：小樽散策 → 帰り
